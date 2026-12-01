@@ -19,8 +19,8 @@ public class Example5 {
         num=num+rev;
         count++;
     }  
-}
-    public static void main(String[] args) {
+}    
+public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the Number: ");
         int num = sc.nextInt();
