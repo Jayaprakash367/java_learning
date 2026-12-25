@@ -1,5 +1,4 @@
 package day10;
-
 public class string_Example1 {
     public static void main(String[] args) {
         String s="Java Programming";
@@ -10,7 +9,6 @@ public class string_Example1 {
         System.out.println("------------------------------------------");
         System.out.println("Length:"+len);
         System.out.println("------------------------------------------");
-
         //charAt() -> access specific char
         char ch=s.charAt(0);
         System.out.println("First letter :"+ch);
